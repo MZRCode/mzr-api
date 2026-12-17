@@ -1,24 +1,8 @@
 module.exports = {
     handleError: function (data) {
-        const { errorCode, error, errorDescription } = data;
+        if (!data || typeof data !== 'object') throw new Error('[MZR API] Unknown API error.');
 
-        switch (errorCode) {
-            case 400:
-                throw new Error(`[${error}] ${errorDescription}`);
-            case 401:
-                throw new Error(`[${error}] ${errorDescription}`);
-            case 404:
-                throw new Error(`[${error}] ${errorDescription}`);
-            case 408:
-                throw new Error(`[${error}] ${errorDescription}`);
-            case 422:
-                throw new Error(`[${error}] ${errorDescription}`);
-            case 429:
-                throw new Error(`[${error}] ${errorDescription}`);
-            case 500:
-                throw new Error(`[${error}] ${errorDescription}`);
-            default:
-                throw new Error(`[${error}] ${errorDescription}`);
-        }
+        const { error, errorDescription } = data;
+        throw new Error(`[${error || 'MZR API'}] ${errorDescription || 'An error occurred.'}`);
     }
-}
+};

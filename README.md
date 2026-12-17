@@ -18,8 +18,8 @@ MZR-API is a Node.js module designed to simplify sending requests to the MZR API
 
 ### 🚀 Getting Started
 - [❓ Support](https://discord.gg/ktVdQYrtXF)
-- [🌐 Website](https://www.mzrdev.xyz)
-- [📚 Documentation](https://docs.mzrdev.xyz)
+- [🌐 Website](https://mzrdev.com)
+- [📚 Documentation](https://mzrapi.mzrdev.com)
 - [💻 Github](https://github.com/MZRCode/mzr-api)
 
 ### 📥 Installation
@@ -29,8 +29,19 @@ pnpm add mzr-api
 yarn add mzr-api
 ```
 
+### ❔ What's new in 1.2.0?
+- Fun fonksyonundan magik ve stickbug özellikleri kaldırıldı.
+- Namaz Vakitleri fonksyonu 30 kat daha hızlı olacak şekilde güncellendi.
+- Translate fonksyonunun tüm satırları yeniden kodlandı!
+
 ### 📝 Usage Examples
-Here are some usage examples. For more detailed information and additional examples, please refer to our [documentation](https://docs.mzrdev.xyz).
+Here are some usage examples. For more detailed information and additional examples, please refer to our [documentation](https://mzrapi.mzrdev.com).
+
+### 📚 Available SDK Methods
+- **Türkiye & Daily Info:** `altin()`, `doviz()`, `depremler(limit)`, `haberler(kategori, limit)`, `namazVakitleri(il, ilce)`, `akaryakit(il?)`, `turkiyeProvinces(search?)`, `validateIban(iban)`, `validateTckn(no)`, `weather(city)`, `mesafe(from, to)`, `yemekTarifi(query?)`
+- **Finance & Blockchain:** `crypto(coins, currencies)`, `convertCurrency(from, to, amount)`, `historicalExchange(date, from, to, amount)`, `stockPrice(symbol)`, `calculateSMA(symbol, period)`, `stock(company, currency)`, `txidCheck(network, hash)`
+- **Discord, Gaming & Social:** `users(id)`, `discordInvite(code)`, `minecraftServer(ip, port)`, `steam(game)`, `robloxUser(username)`, `ytChannel(id)`, `lyrics(song)`, `fun(type, image, options)`
+- **Developer, Network & Text Tools:** `githubUser(username)`, `npmPackage(packageName)`, `ogMeta(url)`, `pageToMarkdown(url)`, `sslCheck(domain)`, `httpCheck(url)`, `dnsLookup(domain)`, `ipLookup(address)`, `whois(domain)`, `rdapLookup(domain)`, `myIp()`, `unshortenUrl(url)`, `qrCode(text, size)`, `colorInfo(hex)`, `hash(text, algorithm)`, `generatePassword(options)`, `jwtDecode(token)`, `jsonFormat(json, indent)`, `textDiff(text1, text2)`, `textStats(text)`, `redactPII(text)`, `slugify(text)`, `fakeUser(count)`, `encodeBase64(text)`, `decodeBase64(encodedText)`, `generateUUID()`, `translate(message, to, autoCorrect)`, `languageDetection(text)`, `textSimilarity(text1, text2)`, `textSummarization(title, text)`, `wikipedia(search)`, `countries(options)`, `airports(options)`, `publicHolidays(year, country)`, `quotesRandom(language)`, `quotesAuthor(author, lang)`, `quotesCategories()`, `proxyCheck(proxies)`, `rateLimitCheck(proxies, url)`
 
 #### Example: Get Version
 ```js
@@ -73,10 +84,10 @@ const mzrapi = new Api('YOUR_API_KEY');
     console.log(data);
 })();
 ```
-> For more examples and detailed information, please refer to our [documentation](https://docs.mzrdev.xyz).
+> For more examples and detailed information, please refer to our [documentation](https://mzrapi.mzrdev.com).
 
 ### 📢 Contributing
-If you would like to contribute, please check out our [Contributing Guide](https://www.mzrdev.xyz/contributing).
+If you would like to contribute, please check out our [Contributing Guide](https://mzrdev.com/contributing).
 
 ### 📜 License
 This project is licensed under the [MIT Lisansı](https://opensource.org/licenses/MIT).

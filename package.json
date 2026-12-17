@@ -58,7 +58,18 @@
   ],
   "license": "MIT",
   "main": "./file/export.js",
+  "exports": {
+    ".": {
+      "types": "./typings/index.d.ts",
+      "import": "./file/export.mjs",
+      "require": "./file/export.js"
+    },
+    "./package.json": "./package.json"
+  },
   "types": "./typings/index.d.ts",
+  "scripts": {
+    "test": "node --test test/sdk.test.js"
+  },
   "name": "mzr-api",
   "repository": {
     "type": "git",
